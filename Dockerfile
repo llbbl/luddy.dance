@@ -1,4 +1,4 @@
-FROM caddy:2.11.6-alpine
+FROM caddy:2.11.9-alpine
 
 RUN addgroup -S caddy && adduser -S -G caddy caddy
 
